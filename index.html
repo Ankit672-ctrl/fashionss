@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fashion Collab Hub — Welcome</title>
+
+  <!-- ✅ Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <!-- ✅ External CSS -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- ✅ Favicon (Optional) -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+<body class="page welcome-page">
+  <!-- ✅ HEADER -->
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html">Fashion Collab Hub</a>
+    </div>
+    <nav class="top-nav">
+      <a href="login.html" class="btn small">Login</a>
+      <a href="signup.html" class="btn small ghost">Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- ✅ HERO SECTION -->
+  <main class="hero full-bleed">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="https://player.vimeo.com/external/295996916.sd.mp4?s=1b1c1a9a0e0f0e3f8b0d2a3c3f0d7d0e9a0b6cc&profile_id=165&oauth2_token_id=57447761" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content container">
+      <h1 class="hero-title">Welcome to <span>Fashion Collab Hub</span></h1>
+      <p class="lead">
+        Where photographers, designers, models, and makers meet, post, and collaborate — in real time.
+      </p>
+
+      <div class="hero-actions">
+        <a href="login.html" class="btn large gradient" id="getStartedBtn">Get Started</a>
+        <a href="signup.html" class="btn large ghost">Join Now</a>
+      </div>
+
+      <div class="hero-features">
+        <div>• Real-time media feed</div>
+        <div>• Profile galleries & short videos</div>
+        <div>• Follow, like & discuss</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ✅ FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Fashion Collab Hub — Built with love for fashion</small>
+    </div>
+  </footer>
+
+  <!-- ✅ JS SCRIPT -->
+  <script>
+    // Dynamically update footer year
+    document.addEventListener("DOMContentLoaded", () => {
+      const yearElement = document.getElementById("year");
+      if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+      }
+    });
+  </script>
+</body>
+</html>

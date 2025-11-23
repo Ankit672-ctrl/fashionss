@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile — Fashion Collab Hub</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page profile-page">
+  <header class="site-header">
+    <div class="brand"><a href="dashboard.html">Fashion Collab Hub</a></div>
+    <nav class="top-nav">
+      <a href="dashboard.html" class="btn small ghost">Home</a>
+      <a href="index.html" class="btn small">Logout</a>
+    </nav>
+  </header>
+
+  <main class="container profile-container">
+    <section class="profile-hero panel-card">
+      <div class="profile-hero-media">
+        <img id="profileCover" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="cover">
+        <div class="overlay"></div>
+      </div>
+      <div class="profile-info">
+        <img id="profileAvatar" class="avatar-large" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="avatar">
+        <h2 id="profileName">Creative Name</h2>
+        <div id="profileCategory" class="muted">Photographer</div>
+        <p id="profileBio">A short bio about the creative. Loves editorial photography, vintage styling and sustainable fashion.</p>
+        <div class="profile-stats">
+          <div><strong id="profileFollowers">0</strong><small>Followers</small></div>
+          <div><strong id="profileFollowing">0</strong><small>Following</small></div>
+          <div><strong id="profileLikes">0</strong><small>Likes</small></div>
+        </div>
+        <div class="profile-actions">
+          <button id="followProfileBtn" class="btn gradient">Follow</button>
+          <button id="messageProfile" class="btn ghost">Message</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-grid">
+      <h3>Gallery</h3>
+      <div id="gallery" class="grid-tiles">
+        <!-- Photos & short videos inserted here -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><small>Fashion Collab Hub</small></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

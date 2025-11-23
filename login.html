@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Fashion Collab Hub</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="page dashboard-page">
+  <!-- ✅ HEADER -->
+  <header class="site-header sticky">
+    <div class="brand">
+      <a href="dashboard.html">Fashion Collab Hub</a>
+    </div>
+
+    <div class="search-wrap">
+      <input id="globalSearch" type="text" placeholder="Search creatives by name..." />
+      <button id="searchBtn" class="btn small ghost">Search</button>
+      <div id="searchResults" class="search-results hidden"></div>
+    </div>
+
+    <nav class="top-nav">
+      <div class="profile-mini" id="miniProfile">
+        <img
+          id="miniAvatar"
+          src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop"
+          alt="User avatar"
+        />
+        <div class="mini-name">You</div>
+        <div class="dropdown">
+          <a href="profile.html" class="muted">Profile</a>
+          <a id="logoutBtn" href="index.html" class="muted">Logout</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ✅ MAIN CONTENT -->
+  <main class="container grid-3">
+    <!-- Left Column -->
+    <aside class="panel left">
+      <div class="panel-card">
+        <h3>Categories</h3>
+        <ul class="category-list">
+          <li>Photographers</li>
+          <li>Designers</li>
+          <li>Models</li>
+          <li>Stylists</li>
+          <li>MUA</li>
+        </ul>
+      </div>
+
+      <div class="panel-card">
+        <h4>Featured Designers</h4>
+        <div class="feature-grid">
+          <figure class="feature">
+            <img
+              src="https://images.unsplash.com/photo-1520975918368-0c8b9f03b6a2?q=80&w=800&auto=format&fit=crop"
+              alt="Maison Noir design"
+            />
+            <figcaption>Maison Noir</figcaption>
+          </figure>
+          <figure class="feature">
+            <img
+              src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?q=80&w=800&auto=format&fit=crop"
+              alt="Studio Lumen design"
+            />
+            <figcaption>Studio Lumen</figcaption>
+          </figure>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Middle Column (Feed) -->
+    <section class="panel feed">
+      <div class="post-box panel-card">
+        <div class="post-box-inner">
+          <textarea
+            id="postText"
+            placeholder="Share a look, upload a shot or drop a short video..."
+          ></textarea>
+
+          <div class="post-controls">
+            <input type="file" id="postMedia" accept="image/*,video/*" />
+            <input type="text" id="postMediaURL" placeholder="or paste image/video URL" />
+            <button id="postBtn" class="btn gradient">Post</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="feedList" class="feed-list">
+        <!-- Dynamic posts will appear here -->
+      </div>
+    </section>
+
+    <!-- Right Column -->
+    <aside class="panel right">
+      <div class="panel-card">
+        <h3>Community Chatter</h3>
+        <div class="chatter">
+          <div class="chatter-item">
+            Sofia (Designer): New capsule collection drop — thoughts?
+          </div>
+          <div class="chatter-item">
+            Arjun (Photographer): Where to find low-cost studio lights?
+          </div>
+          <div class="chatter-item">
+            Priya (Model): Collab: lookbook shoot this weekend
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-card">
+        <h4>Trending Looks</h4>
+        <div class="trend-grid">
+          <img
+            src="https://images.unsplash.com/photo-1535914254981-b5012eebbd15?q=80&w=800&auto=format&fit=crop"
+            alt="Trending look 1"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=800&auto=format&fit=crop"
+            alt="Trending look 2"
+          />
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ✅ FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Fashion Collab Hub — Connect • Create • Collab</small>
+    </div>
+  </footer>
+
+  <!-- ✅ POST TEMPLATE -->
+  <template id="postTemplate">
+    <article class="post-card panel-card">
+      <div class="post-head">
+        <img class="post-avatar" src="" alt="Post author avatar" />
+        <div>
+          <div class="post-author"></div>
+          <div class="post-meta muted"></div>
+        </div>
+      </div>
+
+      <div class="post-body">
+        <p class="post-text"></p>
+        <div class="post-media"></div>
+      </div>
+
+      <div class="post-actions">
+        <button class="btn-icon like-btn">❤ <span class="like-count">0</span></button>
+        <button class="btn-icon follow-btn">➕ Follow</button>
+        <button class="btn-icon view-profile">View</button>
+      </div>
+    </article>
+  </template>
+
+  <!-- ✅ SCRIPT -->
+  <script>
+    // Year in footer
+    document.addEventListener("DOMContentLoaded", () => {
+      const yearSpan = document.getElementById("year");
+      if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+    });
+  </script>
+
+  <script src="app.js"></script>
+</body>
+</html>
